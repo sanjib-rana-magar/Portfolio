@@ -1,0 +1,113 @@
+/* Portfolio style */
+body{
+    margin: 0px;
+    padding: 0px;
+
+}
+
+/* Navigation Menu */
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    /* Size */
+    width: 100vw;
+    height: 10vh;
+
+    /* Color */
+    background-color: whitesmoke;
+    color: navy;
+
+    /* Position */
+
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.links{
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+}
+
+span{
+    font-size: 20px;
+    font-weight: 550;
+}
+
+a{
+    text-decoration: none;
+    color: navy;
+}
+
+/* Image and Content */
+.image{
+    width: 380px;
+    height: 380px;
+    background-image: url(111111.jpg);
+    background-size: cover;
+
+    /* Position */
+    position: fixed;
+    top: 12vh;
+    left: 3vw;
+
+    /* border and its radius */
+    border-radius: 50%;
+    border: 5px solid navy;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+}
+
+.content{
+    width: 60%;
+    position: relative;
+    left: 20vw;
+    top: 20vh;
+    z-index: -1;
+}
+h1{
+    color: navy;
+}
+
+/* Tablate View */
+
+@media (max-width: 768px){
+    /* Image and Content */
+    main{
+        position: relative;
+        top: 12vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .image{
+        position: relative;
+        top: 0%;
+        left: 0%;
+
+        /* Size */
+        width: 250px;
+        height: 250px;
+
+    }
+
+    .content{
+        position: relative;
+        left: 0%;
+        top: 0%;
+        width: 90%;
+
+    }
+}
+
+
+
+
